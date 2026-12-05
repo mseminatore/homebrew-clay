@@ -7,23 +7,23 @@ class ClayLang < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mseminatore/clay/releases/download/v0.3.16/clay-0.3.16-macos-arm64.tar.gz"
-      sha256 "0abf64960320d305ae440511c1102e0761df351eceeab7b2fa6cfa81017fd1d3"
+      url "https://github.com/mseminatore/clay/releases/download/v0.3.17/clay-0.3.17-macos-arm64.tar.gz"
+      sha256 "5b8c1183a7f6c15241aa5e285c69e4197ba0cb7039af284099d2c642b3965b64"
     end
     on_intel do
-      url "https://github.com/mseminatore/clay/releases/download/v0.3.16/clay-0.3.16-macos-x86_64.tar.gz"
-      sha256 "931490dac4876e71c5f12403b009bacc6ca0b10fb09dcaac74d2777f0a5ea01b"
+      url "https://github.com/mseminatore/clay/releases/download/v0.3.17/clay-0.3.17-macos-x86_64.tar.gz"
+      sha256 "830c428f1a1c6c175e8f44fa7085fbe5b3baeb04383867f50dce559d7a499da7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mseminatore/clay/releases/download/v0.3.16/clay-0.3.16-linux-arm64.tar.gz"
-      sha256 "ae0532d8959cdfa869609d27bd65bbe67098b0ac481b5307fec4a40914954360"
+      url "https://github.com/mseminatore/clay/releases/download/v0.3.17/clay-0.3.17-linux-arm64.tar.gz"
+      sha256 "744877639534f560dcbde9933e7e3a3161a5ff53a5da0933ef0643f792a3d2a6"
     end
     on_intel do
-      url "https://github.com/mseminatore/clay/releases/download/v0.3.16/clay-0.3.16-linux-x86_64.tar.gz"
-      sha256 "68d052a19b1ed803296535f2a0012a8f9a934520fa910bbe0710c54f400693c0"
+      url "https://github.com/mseminatore/clay/releases/download/v0.3.17/clay-0.3.17-linux-x86_64.tar.gz"
+      sha256 "52a361da3c3263a1101ab3fd3d616902684c459f4e81bc29ac94ea32d7788ee7"
     end
   end
 
